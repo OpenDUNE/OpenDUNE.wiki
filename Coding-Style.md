@@ -1,6 +1,7 @@
 The following rules should apply to all code used in this project.
 Please note that Pull-Requests or other patches not following these
-standards, will be asked to change to comply with the coding style.
+standards will be asked to be changed so they comply with the
+coding style.
 
 ## General
 * C89 code (-ansi -pedenatic for GCC)
