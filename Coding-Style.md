@@ -24,7 +24,7 @@ coding style.
 * Add Doxygen comments to function, and document what it does (Don't forget @param and @return)
 ```C
 /**
- * My Test function
+ * My Test function.
  */
 void Test()
 {
