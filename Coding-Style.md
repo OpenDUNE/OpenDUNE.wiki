@@ -49,7 +49,9 @@ void *myPointer = NULL;
 * Ifs with an else are always scoped
 ```C
 if () {
+    /* .. */
 } else {
+    /* .. */
 }
 ```
 * Use extra () when using bit-operators. The order of execution is not always as clear as you might think
