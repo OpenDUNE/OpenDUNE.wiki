@@ -20,6 +20,7 @@ coding style.
 ## Functions
 * CamelCase for function names, no _
 * Scope opening of function on newline
+* Use ```foo(void)```, not ```foo()```
 * Add Doxygen comments to function, and document what it does (Don't forget @param and @return)
 ```C
 /**
@@ -45,7 +46,7 @@ void *myPointer = NULL;
 ## Control Flow
 * Scope opening at the end of the line
 * Spaces between () and outside ( so '```if (1)```', not '```if(1)```' and not '```if ( 1 )```')
-* Single statements on the same line, else start a scope
+* Single statements on the same line, else start a scope. Note that is only allowed for if-statements when there is no else clause following (see below)
 * Ifs with an else are always scoped
 ```C
 if () {
@@ -54,9 +55,20 @@ if () {
     /* .. */
 }
 ```
-* Use extra () when using bit-operators. The order of execution is not always as clear as you might think
+* All switch fall-throughs must be marked like:
 ```C
-if ((a & 1) == 1) {
+case 1:
     /* .. */
-}
+    /* FALL THROUGH */
+case 2:
+    /* .. */
+    break;
 ```
+
+## Readability
+* Put a space before and after binary operators: ```a + b```, ```a == b```, ```a & b```, ```a <<= b```, etc.. Exceptions are ```.```, ```->``` and ```[]``` (no spaces) and ```,``` (just space after it).
+* Put parenthesis where it improves readability: ```*(b++)``` instead of ```*b++```, and ```if ((a & b) && c == 2)``` instead of ```if (a & b && c == 2)```. Basically, don't assume everyone (including yourself) knows precedence rules.
+* Don't treat non-flags as flags: use ```if (char_pointer != NULL && *char_pointer != '\0')```, not ```if (char_pointer && *char_pointer)```.
+* Use ```free(p)``` instead of ```if (p != NULL) free(p)```. ```free(NULL)``` doesn't hurt anyone.
+* No trailing whitespaces
+* Only use tabs to indent from the start of the line.
