@@ -9,7 +9,6 @@ coding style.
 * Start lines with tabs, spaces for everything else.
 * Spaces for aligning things
 * Avoid code duplications
-* emu_ names are reserved for use with libemu, and should be removed
 
 ## Comments
 * Comment using /*
@@ -47,9 +46,15 @@ void *myPointer = NULL;
 * Scope opening at the end of the line
 * Spaces between () and outside ( so '```if (1)```', not '```if(1)```' and not '```if ( 1 )```')
 * Single statements on the same line, else start a scope
+* Ifs with an else are always scoped
+```C
+if () {
+} else {
+}
+```
 * Use extra () when using bit-operators. The order of execution is not always as clear as you might think
 ```C
-if (1) {
+if ((a & 1) == 1) {
     /* .. */
 }
 ```
