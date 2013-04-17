@@ -19,25 +19,25 @@ Some examples:
 * Cases in a switch are always ending with either break, return or /* FALL THROUGH */. They always have default statements, even empty ones. Why? You will never wonder: did they forget the default statement, or is it intended? Did they mean the lack of break? You have no idea how many problems got solved because of this strict approach before they caused the problem in the first place. After a commit someone will notice the lack of a break, and will say: I don't see any of the 3 above statements .. fix it. It is based on the idea that humans make mistakes (news-flash, we all do). By having clear defined rules, we allow others to spot mistakes, and stop them from becoming horrible.
 
 * Implied boolean statements. Examples:
-
+````
     char *s = null;
     if (s) {}
-
+````
 Or:
-
+````
     int a = 1;
     if (a) {}
-
+````
 Or worse:
-
+````
     return !!a;
-
+````
 These statements are a pain in the ass if you want to validate what is written. And often lead to errors and problems in the long run. They should be:
-
+````
     if (s != null) {}
     if (a != 0) {}
     return a == 0 ? false : true;
-
+````
 Every half-decent coder will go: BUT THEY ARE THE SAME. Yes. They are. No the first set of code I cannot give to a slight-less good-half-decent coder, as they will not understand it. The last set, I can give to almost anyone who understand the basics of coding. They will understand what is going on.
 
 
