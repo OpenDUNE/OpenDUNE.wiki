@@ -1,4 +1,4 @@
-OpenDUNE's coding style is very strict. For anyone ever worked in Open Source will very soon notice it is much stricter than many other projects. So why?
+[OpenDUNE's coding style](https://github.com/OpenDUNE/OpenDUNE/wiki/Coding-Style) is very strict. For anyone ever worked in Open Source will very soon notice it is much stricter than many other projects. So why?
 
 The reason is simple: maintainability. Often, developers of projects move on. Leaving behind code that they understand, but nobody else. They will claim: IT IS CLEAR, but others go: wuth .... is written here?
 
