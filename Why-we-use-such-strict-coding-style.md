@@ -38,7 +38,7 @@ These statements are a pain in the ass if you want to validate what is written. 
     if (a != 0) {}
     return a == 0 ? false : true;
 ````
-Every half-decent coder will go: BUT THEY ARE THE SAME. Yes. They are. No the first set of code I cannot give to a slight-less good-half-decent coder, as they will not understand it. The last set, I can give to almost anyone who understand the basics of coding. They will understand what is going on.
+Every half-decent coder will go: BUT THEY ARE THE SAME. Yes. They are. Not the first set of code I cannot give to a slight-less-good-half-decent coder, as they will not understand it. The last set, I can give to almost anyone who understand the basics of coding. They will understand what is going on.
 
 
 
