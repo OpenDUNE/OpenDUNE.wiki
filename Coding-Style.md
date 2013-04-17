@@ -64,6 +64,7 @@ case 2:
     /* .. */
     break;
 ```
+* End all switch cases (even defaults) with 'break' or 'return', unless above applies.
 
 ## Readability
 * Put a space before and after binary operators: ```a + b```, ```a == b```, ```a & b```, ```a <<= b```, etc.. Exceptions are ```.```, ```->``` and ```[]``` (no spaces) and ```,``` (just space after it).
