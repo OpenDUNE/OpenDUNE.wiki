@@ -1,0 +1,20 @@
+OpenDUNE loads the original Dune II for MS-DOS files.
+
+# PAK files
+All Dune II files are enclosed into PAK files, such as DUNE.PAK, INTRO.PAK etc.
+Theses are archives containing the data files. You can build a tool to extract PAK files by going to the _tools/_ directory and using _make_.
+
+# Sounds & Musics
+Digitized sounds are stored using the Creative Voice format designed for the Sound Blaster. They are using 8bit unsigned uncompressed PCM samples.
+
+Musics are using mainly XMI (extended midi) format, for PC Speaker, Tandy 3 voices, General Midi or Roland MT-32.
+For Adlib, ADL format is used.
+
+# Graphics
+Various formats are used : 
+* SHP for sprites
+* WSA for animations 
+* CPS for pictures
+
+# Scenarios
+Scenarios are stored as text .INI files
