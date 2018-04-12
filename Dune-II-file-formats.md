@@ -16,11 +16,11 @@ Various formats are used :
 * WSA for animations 
 * CPS for pictures
 * .PAL for VGA palettes (256 colors with 6bits for each R, G, B component)
+* DUNE.ICN file for tiles
 
 # Scenarios
 Scenarios are stored as text .INI files
 
 # Others
 * .EMC (IFF Data)
-* .ICN (IFF Data)
 * .FNT Font data
