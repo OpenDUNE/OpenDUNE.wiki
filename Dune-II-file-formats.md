@@ -18,6 +18,8 @@ Various formats are used :
 * .PAL for VGA palettes (256 colors with 6bits for each R, G, B component)
 * DUNE.ICN file for tiles
 
+A few tools to convert theses formats are available in [tools](/OpenDUNE/OpenDUNE/tree/master/tools)
+
 # Scenarios
 Scenarios are stored as text .INI files
 
